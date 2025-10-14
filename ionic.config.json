@@ -1,0 +1,7 @@
+{
+  "name": "socialTabs",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
