@@ -1,0 +1,70 @@
+.amazon-grid-yellow {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+/* Tarjeta de producto */
+.product-card-yellow {
+  background-color: #fffacd; /* amarillo claro */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card-yellow:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* Imagen del producto */
+.product-image-placeholder {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.product-image-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Información del producto */
+.product-info {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.product-info h4 {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0;
+  color: #111;
+}
+
+.product-info .price {
+  font-size: 13px;
+  color: #b12704;
+  margin: 0;
+}
+
+ion-button {
+  margin-top: auto;
+  font-size: 12px;
+  --background: #ffca28;
+  --color: #111;
+  transition: background 0.2s;
+}
+
+ion-button:hover {
+  --background: #ffc107;
+}

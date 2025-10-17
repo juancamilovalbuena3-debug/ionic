@@ -1,17 +1,33 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title>
-      Tab 2
-    </ion-title>
+    <ion-title>Twitter</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content [fullscreen]="true" style="--background: #e6f0fa;">
+  <div class="login-container">
+    
+  
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
+    <h2>Bienvenido a Twitter</h2>
+    <p>Conéctate para ver lo que está pasando</p>
+
+    <form>
+      <ion-item class="twitter-input">
+        <ion-label position="floating">Usuario o correo electrónico</ion-label>
+        <ion-input type="text"></ion-input>
+      </ion-item>
+
+      <ion-item class="twitter-input">
+        <ion-label position="floating">Contraseña</ion-label>
+        <ion-input type="password"></ion-input>
+      </ion-item>
+
+      <ion-button expand="full" color="primary" class="twitter-button">
+        Iniciar Sesión
+      </ion-button>
+    </form>
+
+    <p class="forgot-password">¿Olvidaste tu contraseña?</p>
+  </div>
 </ion-content>

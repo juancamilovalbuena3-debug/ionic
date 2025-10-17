@@ -1,0 +1,60 @@
+.login-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 40px 30px;
+  background-color: #b1d6d6;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-logo {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #1da1f2; /* Azul Twitter */
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+p {
+  margin-bottom: 25px;
+  color: #555555;
+  font-size: 14px;
+}
+
+.twitter-input {
+  --background: #747c81;
+  --border-radius: 12px;
+  --padding-start: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccd6dd;
+}
+
+ion-input {
+  color: #000000; /* Texto negro */
+  font-weight: 500;
+  font-size: 14px;
+}
+
+ion-label {
+  color: #555555; /* Etiqueta gris para que contraste */
+  font-weight: 400;
+}
+
+.twitter-button {
+  --border-radius: 25px;
+  --background: #1da1f2;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.forgot-password {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #1da1f2;
+  cursor: pointer;
+}

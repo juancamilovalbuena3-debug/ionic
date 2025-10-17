@@ -1,1 +1,47 @@
+.custom-tab-bar {
+  background-color: #ffffff;
+  border-top: 2px solid #e0e0e0;
+  font-weight: 600;
+  --color-selected: #000;
+  padding-bottom: env(safe-area-inset-bottom);
+}
 
+/* Facebook */
+ion-tab-button.facebook {
+  --color: #3b5998;
+  --color-selected: #3b5998;
+}
+
+/* Twitter (X) */
+ion-tab-button.twitter {
+  --color: #000000;
+  --color-selected: #000000;
+}
+
+/* Instagram (degradado visual) */
+ion-tab-button.instagram {
+  --color: #d6249f;
+  --color-selected: #d6249f;
+}
+
+/* YouTube */
+ion-tab-button.youtube {
+  --color: #ff0000;
+  --color-selected: #ff0000;
+}
+
+/* Amazon */
+ion-tab-button.amazon {
+  --color: #ff9900;
+  --color-selected: #ff9900;
+}
+
+/* Iconos grandes y con animación */
+ion-icon {
+  font-size: 22px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+ion-tab-button.ion-activated ion-icon {
+  transform: scale(1.3);
+}

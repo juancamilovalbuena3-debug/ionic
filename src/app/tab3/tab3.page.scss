@@ -1,0 +1,12 @@
+.imagenes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+  gap: 5px; /* espacio entre imágenes */
+}
+
+.imagenes img {
+  width: 100%; /* ocupa toda la columna */
+  aspect-ratio: 1 / 1; /* altura igual al ancho → cuadrado */
+  border-radius: 8px;
+  object-fit: cover; /* mantiene la imagen centrada y recortada si hace falta */
+}

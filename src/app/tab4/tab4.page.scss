@@ -1,0 +1,50 @@
+.youtube-feed-small {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-bottom: 20px;
+}
+
+/* Tarjeta compacta */
+.video-card-small {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.video-card-small:hover {
+  transform: scale(1.02);
+}
+
+/* Miniatura */
+.thumbnail {
+  width: 120px;
+  height: 68px; /* relación 16:9 */
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+
+/* Información del video */
+.video-info {
+  flex: 1;
+  padding: 5px 10px;
+}
+
+.video-info h4 {
+  margin: 0 0 3px 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #000;
+}
+
+.video-info p {
+  margin: 0;
+  font-size: 11px;
+  color: #555;
+}

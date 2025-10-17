@@ -1,0 +1,26 @@
+<ion-header>
+  <ion-toolbar color="danger">
+    <ion-title>YouTube</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding" style="--background: #fafafa;">
+  <div class="youtube-feed-small">
+
+    <div class="video-card-small" *ngFor="let video of [
+      {img: 'imagen1.jpg', title: 'Fernanfloo', channel: 'Canal Ejemplo', views: '1.2M vistas'},
+      {img: 'imagen2.jpg', title: 'Stranger Things', channel: 'Canal Ejemplo', views: '850K vistas'},
+      {img: 'imagen3.jpg', title: 'FIFA 2006', channel: 'Canal Ejemplo', views: '430K vistas'}
+    ]">
+
+      <div class="thumbnail" [style.background-image]="'url(assets/youtube/' + video.img + ')'"></div>
+
+      <div class="video-info">
+        <h4>{{video.title}}</h4>
+        <p>{{video.channel}} • {{video.views}}</p>
+      </div>
+
+    </div>
+
+  </div>
+</ion-content>

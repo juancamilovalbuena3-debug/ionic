@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar color="warning">
+    <ion-title>Amazon</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding" style="--background: #fff8dc;">
+  <div class="amazon-grid-yellow">
+
+    <div class="product-card-yellow" *ngFor="let product of [
+      {name: 'Auriculares Inalámbricos', price: '$59.99', img: 'assets/amazon/imagen1.jpg'},
+      {name: 'Smartwatch Deportivo', price: '$129.99', img: 'assets/amazon/imagen2.jpg'},
+      {name: 'Altavoz Bluetooth', price: '$79.99', img: 'assets/amazon/imagen3.jpg'},
+      {name: 'Cámara Digital', price: '$249.99', img: 'assets/amazon/imagen4.jpg'},
+      {name: 'Laptop Gamer', price: '$999.99', img: 'assets/amazon/imagen5.jpg'}
+    ]">
+
+      <div class="product-image-placeholder">
+        <img [src]="product.img" alt="{{product.name}}">
+      </div>
+
+      <div class="product-info">
+        <h4>{{product.name}}</h4>
+        <p class="price">{{product.price}}</p>
+        <ion-button expand="block" color="warning">Comprar</ion-button>
+      </div>
+
+    </div>
+
+  </div>
+</ion-content>
